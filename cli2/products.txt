@@ -1,0 +1,4 @@
+p1,Gaming Laptop,80000,16GB RAM RTX 3050 512GB SSD,ram,4
+p2,Wireless Headphones,3000,Noise Cancelling Bluetooth,ram,20
+p3,Mechanical Keyboard,4500,RGB Blue Switches,hari,15
+p4,Gaming Mouse,2500,16000 DPI Programmable Buttons,ram,25

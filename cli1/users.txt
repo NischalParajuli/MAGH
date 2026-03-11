@@ -1,0 +1,4 @@
+ram,ram123,1000
+shyam,shyam123,2000
+hari,hari123,3000
+
